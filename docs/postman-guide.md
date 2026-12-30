@@ -11,10 +11,10 @@ is left out, since only Stripe can sign it. For endpoint rules and responses see
 Select an environment before sending a request. Every request starts with `{{baseUrl}}`, so the
 environment decides which server the request goes to.
 
-| Environment       | `baseUrl`                                |
-| ----------------- | ---------------------------------------- |
-| ph-se-07-043-prod | `https://ph-se-07-043.vercel.app/api/v1` |
-| ph-se-07-043-dev  | `http://localhost:5000/api/v1`           |
+| Environment          | `baseUrl`                                   |
+| -------------------- | ------------------------------------------- |
+| ph-se-07-052-ba-prod | `https://ph-se-07-052-ba.vercel.app/api/v1` |
+| ph-se-07-052-ba-dev  | `http://localhost:5000/api/v1`              |
 
 Dev assumes `PORT=5000` in `.env.local`.
 
