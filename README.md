@@ -6,7 +6,7 @@ customers report unplanned outages that technicians fix while customers follow a
 hire technicians and Zone Managers. Fees are paid through Stripe.
 
 **Live API:** <https://ph-se-07-052-ba.vercel.app> \
-**API Docs:** <https://documenter.getpostman.com/view/55697110/2sBYPwWWtk>
+**API Docs:** <https://documenter.getpostman.com/view/55697110/2sBYPzXBYC>
 
 ## Overview
 
