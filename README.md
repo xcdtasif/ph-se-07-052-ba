@@ -221,7 +221,6 @@ The `01` of each role is the demo account, with data for every feature of its ro
 | `pnpm db:reseed`     | Delete all data, then seed                                      |
 | `pnpm fmt`           | Format the code                                                 |
 | `pnpm lint`          | Lint the code and apply fixes                                   |
-| `pnpm test-client`   | Serve the Google login test page at `http://localhost:3000`     |
 | `pnpm stripe:listen` | Forward Stripe webhooks to the local server                     |
 | `pnpm vc:env-sync`   | Replace the Vercel project's env vars with `.env.production`    |
 
@@ -345,7 +344,6 @@ src/
   utils/          Helpers: Dhaka time, row locks, errors, responses
 prisma/           Schema, models and migrations
 docs/             API docs (api-docs/, one page per module), Postman guide and ERD
-test-client/      Page that gets a Google code for testing Google login from Postman
 ```
 
 ## Deployment
