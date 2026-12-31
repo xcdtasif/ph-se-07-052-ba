@@ -44,10 +44,12 @@ change. Log in again.
 
 ### Bot Check
 
-**Register User**, **Log In User** and **Forgot Password** send `"turnstileToken": "XXXX.DUMMY.TOKEN.XXXX"`. That's
+Every request that needs a bot check, such as **Register User**, **Log In User** and **Forgot Password**, sends `"turnstileToken": "XXXX.DUMMY.TOKEN.XXXX"`. That's
 Cloudflare's dummy token, which the API accepts while `TURNSTILE_SECRET_KEY` is Cloudflare's test
-secret (`1x0000000000000000000000000000000AA`), as it is on the deployed API. With a real secret,
-only a token from the frontend's widget passes.
+secret (`1x0000000000000000000000000000000AA`), so use it locally.
+
+The deployed API has a real secret and refuses the dummy token: only a token from the frontend's
+widget passes. Test these requests on the dev environment, or use the live frontend.
 
 ### Sample Accounts
 

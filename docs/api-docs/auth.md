@@ -50,8 +50,9 @@ device. Tokens issued before them are then rejected:
 Register User, Log In User, Forgot Password and [Send Application Code](application.md#send-application-code) need a Cloudflare Turnstile token in the body as `turnstileToken`.
 The frontend gets it from the Turnstile widget. Each token works once and expires after 5 minutes.
 
-The deployed API uses Cloudflare's test secret, which accepts only the dummy token, so from Postman
-send:
+The deployed API has a real secret, so it accepts only tokens from the frontend's widget. Locally, set
+`TURNSTILE_SECRET_KEY` to Cloudflare's test secret (`1x0000000000000000000000000000000AA`), which
+accepts only the dummy token, and send from Postman:
 
 ```json
 "turnstileToken": "XXXX.DUMMY.TOKEN.XXXX"

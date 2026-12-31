@@ -181,10 +181,10 @@ missing. Only the seed script reads `ADMIN_*`, and `ADMIN_NAME` is optional.
 
 ### Bot Check
 
-Register, log in and forgot password need a Turnstile token. With Cloudflare's test secret
-`1x0000000000000000000000000000000AA` in `TURNSTILE_SECRET_KEY`, the API accepts the dummy token
-`XXXX.DUMMY.TOKEN.XXXX`, which is what the Postman requests send. With a real secret, only a token
-from the frontend's widget passes.
+Register, log in, forgot password and the job application email code need a Turnstile token. The
+deployed API has a real secret, so it accepts only a token from the frontend's widget. For Postman, set
+`TURNSTILE_SECRET_KEY` to Cloudflare's test secret `1x0000000000000000000000000000000AA` locally: the
+API then accepts the dummy token `XXXX.DUMMY.TOKEN.XXXX`, which the Postman requests send.
 
 ### Seed Data
 
