@@ -5,12 +5,12 @@ power to load shedding, users request electricity connections that Zone Managers
 customers report unplanned outages that technicians fix while customers follow along, and admins
 hire technicians and Zone Managers. Fees are paid through Stripe.
 
-| Link          | URL                                                            |
-| ------------- | -------------------------------------------------------------- |
-| Live API      | <https://ph-se-07-052-ba.vercel.app>                           |
-| Live site     | <https://ph-se-07-052-fa.vercel.app>                           |
-| API docs      | <https://documenter.getpostman.com/view/55697110/2sBYPzXBYC>   |
-| Frontend repo | [ph-se-07-052-fa](https://github.com/xcdtasif/ph-se-07-052-fa) |
+| Link          | URL                                                          |
+| ------------- | ------------------------------------------------------------ |
+| Live API      | <https://ph-se-07-052-ba.vercel.app>                         |
+| Live site     | <https://ph-se-07-052-fa.vercel.app>                         |
+| API docs      | <https://documenter.getpostman.com/view/55697110/2sBYPzXBYC> |
+| Frontend repo | <https://github.com/xcdtasif/ph-se-07-052-fa>                |
 
 ## Overview
 
