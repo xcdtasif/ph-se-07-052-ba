@@ -5,8 +5,12 @@ power to load shedding, users request electricity connections that Zone Managers
 customers report unplanned outages that technicians fix while customers follow along, and admins
 hire technicians and Zone Managers. Fees are paid through Stripe.
 
-**Live API:** <https://ph-se-07-052-ba.vercel.app> \
-**API Docs:** <https://documenter.getpostman.com/view/55697110/2sBYPzXBYC>
+| Link          | URL                                                            |
+| ------------- | -------------------------------------------------------------- |
+| Live API      | <https://ph-se-07-052-ba.vercel.app>                           |
+| Live site     | <https://ph-se-07-052-fa.vercel.app>                           |
+| API docs      | <https://documenter.getpostman.com/view/55697110/2sBYPzXBYC>   |
+| Frontend repo | [ph-se-07-052-fa](https://github.com/xcdtasif/ph-se-07-052-fa) |
 
 ## Overview
 
@@ -245,8 +249,7 @@ shape, and every request with its validation rules and responses.
 | [Analytics](docs/api-docs/analytics.md)             | Outage analytics for a zone or the whole company                           |
 | [Admin](docs/api-docs/admin.md)                     | Company stats and the audit log                                            |
 
-The endpoints are also in a Postman collection, grouped by module and then by role. To run them
-against your own server or the live API, see the [Postman Guide](docs/postman-guide.md).
+To run the requests in Postman, see the [Postman Guide](docs/postman-guide.md).
 
 ### Conventions
 
